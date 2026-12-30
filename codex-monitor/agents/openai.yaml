@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Monitor"
+  short_description: "React to background events while Codex works"
+  default_prompt: "Use $codex-monitor to write and verify a temporary watcher for the requested event. Keep working and act when it fires."

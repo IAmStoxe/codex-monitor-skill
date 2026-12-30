@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="296" viewBox="0 0 1200 296" role="img" aria-labelledby="title desc">
+  <title id="title">Codex Monitor</title>
+  <desc id="desc">A Codex skill for background alerts. Codex switches from receipt tests when the orders API comes back, runs the integration tests, then works on CSV export.</desc>
+  <rect width="1200" height="296" rx="12" fill="#efede2"/>
+  <g fill="#182c28">
+    <rect x="48" y="41" width="32" height="26" rx="4"/>
+    <path d="M55 48l6 6-6 6m9-1h9" stroke="#b1f4c1" stroke-width="2.5" fill="none"/>
+    <text x="94" y="61" font-family="Consolas, monospace" font-size="20" font-weight="bold" letter-spacing="2.4">CODEX SKILL</text>
+    <text x="44" y="150" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="76" letter-spacing="-3.5">Codex Monitor</text>
+    <g font-family="Arial, Helvetica, sans-serif" font-size="30">
+      <text x="48" y="208">Watch in the background.</text>
+      <text x="48" y="245">React mid-turn.</text>
+    </g>
+  </g>
+  <g transform="translate(609 24)">
+    <rect width="567" height="248" rx="10" fill="#152723"/>
+    <path d="M26 61H541" stroke="#41564e"/>
+    <g font-family="Consolas, monospace" font-size="21">
+      <text x="26" y="40" fill="#b1f4c1">$codex-monitor</text>
+      <text x="213" y="40" fill="#f4f3ea">Tell me when the API is up</text>
+    </g>
+    <path d="M39 92V215" stroke="#638177" stroke-width="2"/>
+    <g fill="#b1f4c1">
+      <circle cx="39" cy="92" r="5"/>
+      <circle cx="39" cy="174" r="5"/>
+    </g>
+    <rect x="23" y="114" width="521" height="38" rx="5" fill="#53392a"/>
+    <path d="M39 123l10 10-10 10-10-10Z" fill="#ff985e"/>
+    <path d="M32 211l6 6 11-12" stroke="#b1f4c1" stroke-width="3" fill="none"/>
+    <g font-family="Arial, Helvetica, sans-serif" font-size="23" fill="#f4f3ea">
+      <text x="65" y="100">Fixing receipt counts</text>
+      <text x="65" y="141" fill="#ffb27c" font-weight="bold">Alert · Orders API is back online</text>
+      <text x="65" y="182">Running integration tests</text>
+      <text x="65" y="223">Continuing with CSV export</text>
+    </g>
+  </g>
+</svg>

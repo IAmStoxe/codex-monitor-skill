@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="224" viewBox="0 0 1000 224" role="img"><title>One CI watcher reports a failure and a successful retry while Codex reviews a pull request.</title><rect width="1000" height="224" rx="16" fill="#f7f7ef"/>
+<text x="100" y="92" text-anchor="middle" font-family="Arial, sans-serif" font-size="29" font-weight="700" fill="#187357">Monitor</text>
+<path stroke="#187357" stroke-width="4" d="M198 82H951m-13 -10 13 10 -13 10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="100" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="29" font-weight="700" fill="#16332c">Codex</text>
+<text x="562" y="51" text-anchor="middle" font-family="Arial, sans-serif" font-size="29" font-weight="700" fill="#af3e12">Build fails</text>
+<path stroke="#af3e12" stroke-width="4" d="M562 82v57m-10 -11 10 11 10 -11" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="562" cy="82" r="11" fill="#af3e12" stroke="#f7f7ef" stroke-width="4"/>
+<text x="857" y="51" text-anchor="middle" font-family="Arial, sans-serif" font-size="29" font-weight="700" fill="#af3e12">Retry passes</text>
+<path stroke="#af3e12" stroke-width="4" d="M857 82v57m-10 -11 10 11 10 -11" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="857" cy="82" r="11" fill="#af3e12" stroke="#f7f7ef" stroke-width="4"/>
+<text x="290" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="29" font-weight="400" fill="#16332c">Review PR</text>
+<text x="562" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="29" font-weight="700" fill="#af3e12">Inspect logs</text>
+<text x="857" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="29" font-weight="700" fill="#af3e12">Verify fix</text>
+<path stroke="#16332c" stroke-width="3" d="M396 175h58m-12 -9 12 9 -12 9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path stroke="#16332c" stroke-width="3" d="M674 175h58m-12 -9 12 9 -12 9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
